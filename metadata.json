@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Math Tutor",
+  "description": "An AI-powered math helper capable of solving problems from text and images using Gemini 1.5 Pro.",
+  "requestFramePermissions": []
+}
